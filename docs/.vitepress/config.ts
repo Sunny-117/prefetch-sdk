@@ -17,7 +17,7 @@ export default defineConfig({
     nav: [
       { text: '指南', link: '/guide/' },
       { text: 'API', link: '/api/' },
-      { text: 'GitHub', link: 'https://github.com/example/prefetch-sdk' },
+      { text: 'GitHub', link: 'https://github.com/Sunny-117/prefetch-sdk' },
     ],
 
     sidebar: {
@@ -52,7 +52,7 @@ export default defineConfig({
     },
 
     socialLinks: [
-      { icon: 'github', link: 'https://github.com/example/prefetch-sdk' },
+      { icon: 'github', link: 'https://github.com/Sunny-117/prefetch-sdk' },
     ],
 
     footer: {
